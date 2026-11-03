@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prince Maurya – Full-stack web developer and open-source contributor. React.js, Node.js, REST APIs.">
+  <title>Prince Maurya – Full-Stack Web Developer</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="#home">PM<span>.</span></a>
+      <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow" data-reveal>Hello, I'm</p>
+          <h1 aria-label="Prince Maurya">
+            <span class="line" data-split aria-hidden="true">Prince</span>
+            <span class="line accent" data-split aria-hidden="true">Maurya</span>
+          </h1>
+          <p class="role" data-reveal data-delay="500"><span class="typed">Full-Stack Web Developer</span><span class="caret"></span></p>
+          <p class="lead" data-reveal data-delay="650">Third-year Computer Science student building fast, responsive web apps with React.js and Node.js.</p>
+          <div class="actions" data-reveal data-delay="800">
+            <a class="btn" href="#projects">View my work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="avatar-wrap" data-reveal data-delay="300">
+          <div class="avatar" role="img" aria-label="Avatar placeholder with initials PM">PM</div>
+          <span class="float f1">React.js</span><span class="float f2">Node.js</span><span class="float f3">REST APIs</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container grid grid-4">
+        <div class="stat" data-reveal><b class="count" data-to="500" data-suffix="+">0</b><span>images rendered in my gallery app</span></div>
+        <div class="stat" data-reveal data-delay="100"><b class="count" data-to="40" data-suffix="%">0</b><span>faster load with lazy loading</span></div>
+        <div class="stat" data-reveal data-delay="200"><b class="count" data-to="30" data-suffix="h">0</b><span>to build a deepfake detector</span></div>
+        <div class="stat" data-reveal data-delay="300"><b class="count" data-to="100" data-suffix="+">0</b><span>records matched in 12 hours</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container narrow">
+        <h2 data-reveal><span class="num">01</span> About me</h2>
+        <p data-reveal data-delay="100">I'm a BSc Computer Science student (2024–2027) who enjoys turning ideas into working products. I have built full-stack web apps and AI-powered prototypes at national and state hackathons, often under tight deadlines.</p>
+        <p data-reveal data-delay="200">In 2026 I was selected as an open-source contributor for GirlScript Summer of Code, where I fix bugs, add features and improve documentation using Git, pull requests and code reviews.</p>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>React.js</span><span>JavaScript</span><span>TypeScript</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>MySQL</span><span>Tailwind CSS</span><span>Git</span><span>Postman</span>
+        <span>React.js</span><span>JavaScript</span><span>TypeScript</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>MySQL</span><span>Tailwind CSS</span><span>Git</span><span>Postman</span>
+      </div>
+    </div>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 data-reveal><span class="num">02</span> Skills</h2>
+        <div class="grid grid-4">
+          <div class="card" data-reveal><h3>Frontend</h3><ul class="chips"><li>React.js</li><li>JavaScript (ES6+)</li><li>TypeScript</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Responsive Design</li></ul></div>
+          <div class="card" data-reveal data-delay="120"><h3>Backend &amp; Database</h3><ul class="chips"><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>JWT Auth</li><li>MySQL</li><li>MongoDB</li></ul></div>
+          <div class="card" data-reveal data-delay="240"><h3>Tools</h3><ul class="chips"><li>Git &amp; GitHub</li><li>Postman</li><li>VS Code</li><li>Vercel</li><li>Netlify</li><li>Figma</li><li>DevTools</li></ul></div>
+          <div class="card" data-reveal data-delay="360"><h3>CS Core</h3><ul class="chips"><li>DSA</li><li>OOP</li><li>Operating Systems</li><li>Computer Networks</li><li>Web Architecture</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 data-reveal><span class="num">03</span> Projects</h2>
+        <div class="grid grid-3">
+          <article class="card project tilt" data-reveal>
+            <p class="meta">Personal project · 2025</p>
+            <h3>Gallery UI Application</h3>
+            <p>A mobile-first gallery rendering 500+ images from REST APIs. Lazy loading cut load time by roughly 40%, with one-click downloads.</p>
+            <ul class="chips small"><li>React.js</li><li>REST APIs</li><li>Tailwind CSS</li></ul>
+            <a class="link" href="#" aria-label="Gallery UI Application on GitHub (placeholder link)">GitHub ↗</a>
+          </article>
+          <article class="card project tilt" data-reveal data-delay="150">
+            <p class="meta">National hackathon · Jan 2026</p>
+            <h3>Deepfake Detection System</h3>
+            <p>A working detection prototype built in 30 hours against 50+ teams, with backend response time under 3 seconds.</p>
+            <ul class="chips small"><li>HTML5</li><li>Tailwind CSS</li><li>AI/ML</li></ul>
+            <a class="link" href="#" aria-label="Deepfake Detection System on GitHub (placeholder link)">GitHub ↗</a>
+          </article>
+          <article class="card project tilt" data-reveal data-delay="300">
+            <p class="meta">State hackathon · Jan 2026</p>
+            <h3>ART Donor Detection System</h3>
+            <p>An AI/ML donor-matching system that processed 100+ records in 12 hours and placed among the top teams.</p>
+            <ul class="chips small"><li>React.js</li><li>Python</li><li>AI/ML</li></ul>
+            <a class="link" href="#" aria-label="ART Donor Detection System on GitHub (placeholder link)">GitHub ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container narrow center">
+        <h2 data-reveal><span class="num">04</span> Let's build something</h2>
+        <p data-reveal data-delay="100">I'm open to internships and open-source collaboration. Email is the fastest way to reach me.</p>
+        <a class="btn btn-big" data-reveal data-delay="200" href="mailto:princemaurya6921@gmail.com">princemaurya6921@gmail.com</a>
+        <ul class="socials" data-reveal data-delay="300">
+          <li><a href="#" aria-label="LinkedIn profile (placeholder link)">LinkedIn ↗</a></li>
+          <li><a href="#" aria-label="GitHub profile (placeholder link)">GitHub ↗</a></li>
+          <li><a href="#" aria-label="LeetCode profile (placeholder link)">LeetCode ↗</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><p>© 2026 Prince Maurya · Built with HTML, CSS and a little JavaScript</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
