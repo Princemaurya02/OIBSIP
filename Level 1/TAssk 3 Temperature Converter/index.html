@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Convert temperatures between Celsius, Fahrenheit and Kelvin instantly.">
+  <title>Temperature Converter – °C, °F, K</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i></div>
+
+  <main class="app">
+    <header class="head">
+      <h1>Temperature <span>Converter</span></h1>
+      <p>Convert between Celsius, Fahrenheit and Kelvin.</p>
+    </header>
+
+    <div class="panel">
+      <form id="form" novalidate>
+        <label class="label" for="value">Temperature value</label>
+        <input id="value" name="value" type="text" inputmode="decimal" autocomplete="off"
+               placeholder="e.g. 25 or -40.5" aria-describedby="error" aria-invalid="false">
+        <p id="error" class="error" role="alert"></p>
+
+        <fieldset class="units">
+          <legend class="label">Convert from</legend>
+          <label><input type="radio" name="unit" value="C" checked><span>Celsius <small>°C</small></span></label>
+          <label><input type="radio" name="unit" value="F"><span>Fahrenheit <small>°F</small></span></label>
+          <label><input type="radio" name="unit" value="K"><span>Kelvin <small>K</small></span></label>
+        </fieldset>
+
+        <div class="presets" aria-label="Quick examples">
+          <span class="label">Try:</span>
+          <button type="button" data-v="0" data-u="C">Water freezes</button>
+          <button type="button" data-v="37" data-u="C">Body temp</button>
+          <button type="button" data-v="100" data-u="C">Water boils</button>
+        </div>
+
+        <div class="buttons">
+          <button type="submit" class="btn">Convert</button>
+          <button type="button" id="reset" class="btn btn-ghost">Reset</button>
+        </div>
+      </form>
+
+      <section id="results" class="results" aria-live="polite" hidden>
+        <div class="therm" aria-hidden="true"><div class="tube"><div id="fill" class="fill"></div></div><div class="bulb"></div></div>
+        <div class="cards">
+          <div class="rcard" data-u="C"><span>Celsius</span><b id="outC">–</b><em>°C</em></div>
+          <div class="rcard" data-u="F"><span>Fahrenheit</span><b id="outF">–</b><em>°F</em></div>
+          <div class="rcard" data-u="K"><span>Kelvin</span><b id="outK">–</b><em>K</em></div>
+          <p id="feel" class="feel"></p>
+        </div>
+      </section>
+    </div>
+
+    <p class="formula">°F = °C × 9/5 + 32 &nbsp;·&nbsp; K = °C + 273.15</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
