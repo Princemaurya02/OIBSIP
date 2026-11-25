@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple to-do list: add, complete, edit and delete tasks. Saved in your browser.">
+  <title>To-Do App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i></div>
+
+  <main class="app">
+    <header class="head">
+      <p id="today" class="today"></p>
+      <h1>My <span>Tasks</span></h1>
+      <div class="progress" aria-hidden="true"><div id="bar" class="bar"></div></div>
+      <p id="summary" class="summary"></p>
+    </header>
+
+    <form id="add-form" class="add" novalidate>
+      <label for="task-input" class="sr">New task</label>
+      <input id="task-input" type="text" maxlength="120" autocomplete="off" placeholder="What needs doing today?" aria-describedby="form-msg">
+      <button type="submit" class="btn">Add Task</button>
+    </form>
+    <p id="form-msg" class="msg" role="alert"></p>
+
+    <section class="list-card" aria-labelledby="pending-title">
+      <div class="list-head">
+        <h2 id="pending-title">Pending Tasks</h2>
+        <span id="pending-count" class="count">0 pending</span>
+      </div>
+      <ul id="pending-list" class="tasks"></ul>
+    </section>
+
+    <section class="list-card" aria-labelledby="done-title">
+      <div class="list-head">
+        <h2 id="done-title">Completed Tasks</h2>
+        <span id="done-count" class="count done">0 completed</span>
+        <button id="clear-done" class="link-btn" type="button" hidden>Clear all</button>
+      </div>
+      <ul id="done-list" class="tasks"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
